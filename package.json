@@ -54,7 +54,7 @@
     ]
   },
   "dependencies": {
-    "sharp": "^0.34.0"
+    "sharp": "^0.35.3"
   },
   "peerDependencies": {
     "emdash": "^0.12.0"
